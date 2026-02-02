@@ -29,7 +29,6 @@ public class MuscleLogController {
         model.addAttribute("newLog", new MuscleLog());
         
         return "index"; // index.htmlを表示せよ、という命令
-        
     }
 
     // フォームからデータが送られてきた時の処理
